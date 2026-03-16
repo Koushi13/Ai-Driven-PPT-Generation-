@@ -1,0 +1,248 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e6]
+      - generic [ref=e9]: AI PPT Generator
+    - generic [ref=e10]:
+      - combobox "Select AI model" [ref=e11] [cursor=pointer]:
+        - option "nomic-embed-text-v2-moe:latest"
+        - option "qwen3-vl:4b"
+        - option "mistral-large-3:675b-cloud"
+        - option "gemma3:27b-cloud"
+        - option "gemma3:12b-cloud" [selected]
+        - option "gemma3:4b-cloud"
+        - option "gemini-3-flash-preview:cloud"
+        - option "ministral-3:14b-cloud"
+        - option "ministral-3:8b-cloud"
+        - option "ministral-3:3b-cloud"
+        - option "rnj-1:8b-cloud"
+        - option "nemotron-3-nano:30b-cloud"
+        - option "devstral-2:123b-cloud"
+        - option "devstral-small-2:24b-cloud"
+        - option "gpt-oss:120b-cloud"
+        - option "gpt-oss:20b-cloud"
+        - option "cogito-2.1:671b-cloud"
+        - option "deepseek-v3.1:671b-cloud"
+        - option "deepseek-v3.2:cloud"
+        - option "kimi-k2:1t-cloud"
+        - option "kimi-k2-thinking:cloud"
+        - option "kimi-k2.5:cloud"
+        - option "minimax-m2.1:cloud"
+        - option "minimax-m2:cloud"
+        - option "minimax-m2.5:cloud"
+        - option "glm-4.6:cloud"
+        - option "glm-4.7:cloud"
+        - option "glm-5:cloud"
+        - option "qwen3-vl:235b-instruct-cloud"
+        - option "qwen3-vl:235b-cloud"
+        - option "qwen3-next:80b-cloud"
+        - option "qwen3-coder:480b-cloud"
+        - option "qwen3-coder-next:cloud"
+        - option "qwen3.5:397b-cloud"
+        - option "qwen3.5:cloud"
+      - img
+    - generic [ref=e12]:
+      - button "AI IMG" [ref=e13] [cursor=pointer]
+      - button "SVG" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - button "EN" [ref=e16] [cursor=pointer]
+      - button "TA+EN" [ref=e17] [cursor=pointer]
+    - button "New session" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e20]:
+    - generic [ref=e21]:
+      - paragraph [ref=e22]: Templates
+      - button "Corporate Blue" [ref=e23] [cursor=pointer]:
+        - img [ref=e198]
+        - paragraph [ref=e37]: Corporate Blue
+      - button "Tech Dark" [ref=e38] [cursor=pointer]:
+        - img [ref=e210]
+        - paragraph [ref=e54]: Tech Dark
+      - button "Creative Gradient" [ref=e55] [cursor=pointer]:
+        - img [ref=e224]
+        - paragraph [ref=e70]: Creative Gradient
+      - button "Minimal Mono" [ref=e71] [cursor=pointer]:
+        - img [ref=e237]
+        - paragraph [ref=e86]: Minimal Mono
+      - button "Tamil Heritage" [ref=e87] [cursor=pointer]:
+        - img [ref=e250]
+        - paragraph [ref=e106]: Tamil Heritage
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e267]:
+          - img [ref=e269]
+          - paragraph [ref=e288]: Create a high quality 6 slide deck on AI in healthcare with one timeline and one comparison table
+        - generic [ref=e274]:
+          - img [ref=e276]
+          - generic [ref=e279]:
+            - paragraph [ref=e289]:
+              - text: Generating your presentation on
+              - strong [ref=e290]: Create a high quality 6 slide deck on AI in healthcare with one timeline and one comparison table
+              - text: ...
+            - paragraph [ref=e291]: ✓ Created 8 slides. Preview updated on the right!
+      - generic [ref=e116]:
+        - textbox "Prepare me a slide for... (or ask anything)" [ref=e117]
+        - button "Send (Enter)" [active] [ref=e292] [cursor=pointer]:
+          - img [ref=e293]
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - paragraph [ref=e296]: "AI in Healthcare: Transforming Patient Care"
+        - generic [ref=e299]:
+          - generic:
+            - img
+          - generic [ref=e302]:
+            - 'heading "AI in Healthcare: A New Era" [level=1] [ref=e303]'
+            - paragraph [ref=e304]: Revolutionizing Patient Outcomes & Efficiency
+        - generic [ref=e305]:
+          - button [disabled] [ref=e306]:
+            - img [ref=e307]
+          - generic [ref=e309]: 1 / 8
+          - button [ref=e310] [cursor=pointer]:
+            - img [ref=e311]
+        - generic [ref=e313]:
+          - button "PPT" [ref=e314] [cursor=pointer]:
+            - img [ref=e315]
+            - img [ref=e318]
+            - text: PPT
+          - button "PDF" [ref=e321] [cursor=pointer]:
+            - img [ref=e322]
+            - img [ref=e325]
+            - text: PDF
+      - generic [ref=e328]:
+        - 'button "AI in Healthcare: A New Era Revolutionizing Patient Outcomes & Efficiency 1" [ref=e329] [cursor=pointer]':
+          - generic [ref=e331]:
+            - generic:
+              - img
+            - generic [ref=e334]:
+              - 'heading "AI in Healthcare: A New Era" [level=1] [ref=e335]'
+              - paragraph [ref=e336]: Revolutionizing Patient Outcomes & Efficiency
+          - generic [ref=e337]: "1"
+        - button "The Healthcare Imperative 1 Rising costs & aging populations strain resources. 2 Increasing complexity demands smarter solutions. 3 Need for improved accuracy & personalized care. 4 AI offers potential for significant advancements. 2" [ref=e338] [cursor=pointer]:
+          - generic [ref=e340]:
+            - generic:
+              - img
+            - heading "The Healthcare Imperative" [level=2] [ref=e342]
+            - generic [ref=e343]:
+              - generic:
+                - generic [ref=e344]:
+                  - generic [ref=e345]: "1"
+                  - generic [ref=e346]: Rising costs & aging populations strain resources.
+                - generic [ref=e347]:
+                  - generic [ref=e348]: "2"
+                  - generic [ref=e349]: Increasing complexity demands smarter solutions.
+                - generic [ref=e350]:
+                  - generic [ref=e351]: "3"
+                  - generic [ref=e352]: Need for improved accuracy & personalized care.
+                - generic [ref=e353]:
+                  - generic [ref=e354]: "4"
+                  - generic [ref=e355]: AI offers potential for significant advancements.
+          - generic [ref=e357]: "2"
+        - button "Data Landscape Challenges 3" [ref=e358] [cursor=pointer]:
+          - generic [ref=e360]:
+            - heading "Data Landscape Challenges" [level=2] [ref=e362]
+            - document [ref=e364]:
+              - generic [ref=e366]:
+                - generic [ref=e372]:
+                  - paragraph [ref=e378]: Incomplete
+                  - paragraph [ref=e384]: Inconsistent
+                - generic [ref=e385]:
+                  - paragraph [ref=e392]: Data Silos
+                  - paragraph [ref=e399]: Data Quality Issues
+                  - paragraph [ref=e406]: Bias & Errors
+                  - paragraph [ref=e413]: Interoperability Problems
+                  - paragraph [ref=e420]: Reduced Model Accuracy
+                  - paragraph [ref=e427]: Limited AI Utility
+          - generic [ref=e429]: "3"
+        - 'button "AI Models: Diagnosis & Treatment 1 Image recognition for radiology & pathology. 2 Predictive analytics for disease risk assessment. 3 AI-powered drug discovery & personalized medicine. 4 Robotic surgery enhances precision and outcomes. 4" [ref=e430] [cursor=pointer]':
+          - generic [ref=e432]:
+            - generic:
+              - img
+            - 'heading "AI Models: Diagnosis & Treatment" [level=2] [ref=e434]'
+            - generic [ref=e435]:
+              - generic:
+                - generic [ref=e436]:
+                  - generic [ref=e437]: "1"
+                  - generic [ref=e438]: Image recognition for radiology & pathology.
+                - generic [ref=e439]:
+                  - generic [ref=e440]: "2"
+                  - generic [ref=e441]: Predictive analytics for disease risk assessment.
+                - generic [ref=e442]:
+                  - generic [ref=e443]: "3"
+                  - generic [ref=e444]: AI-powered drug discovery & personalized medicine.
+                - generic [ref=e445]:
+                  - generic [ref=e446]: "4"
+                  - generic [ref=e447]: Robotic surgery enhances precision and outcomes.
+          - generic [ref=e449]: "4"
+        - button "AI vs. Traditional Methods Feature Traditional Methods AI-Powered Methods Accuracy Variable, prone to error Higher, data-driven Speed Slower, manual processes Faster, automated Personalization Limited Highly personalized Cost Higher operational costs Potential for cost reduction 5" [ref=e450] [cursor=pointer]:
+          - generic [ref=e452]:
+            - heading "AI vs. Traditional Methods" [level=2] [ref=e454]
+            - table [ref=e456]:
+              - rowgroup [ref=e457]:
+                - row "Feature Traditional Methods AI-Powered Methods" [ref=e458]:
+                  - columnheader "Feature" [ref=e459]
+                  - columnheader "Traditional Methods" [ref=e460]
+                  - columnheader "AI-Powered Methods" [ref=e461]
+              - rowgroup [ref=e462]:
+                - row "Accuracy Variable, prone to error Higher, data-driven" [ref=e463]:
+                  - cell "Accuracy" [ref=e464]
+                  - cell "Variable, prone to error" [ref=e465]
+                  - cell "Higher, data-driven" [ref=e466]
+                - row "Speed Slower, manual processes Faster, automated" [ref=e467]:
+                  - cell "Speed" [ref=e468]
+                  - cell "Slower, manual processes" [ref=e469]
+                  - cell "Faster, automated" [ref=e470]
+                - row "Personalization Limited Highly personalized" [ref=e471]:
+                  - cell "Personalization" [ref=e472]
+                  - cell "Limited" [ref=e473]
+                  - cell "Highly personalized" [ref=e474]
+                - row "Cost Higher operational costs Potential for cost reduction" [ref=e475]:
+                  - cell "Cost" [ref=e476]
+                  - cell "Higher operational costs" [ref=e477]
+                  - cell "Potential for cost reduction" [ref=e478]
+          - generic [ref=e480]: "5"
+        - button "Evolution of AI in Healthcare 6" [ref=e481] [cursor=pointer]:
+          - generic [ref=e483]:
+            - generic:
+              - img
+            - heading "Evolution of AI in Healthcare" [level=2] [ref=e485]
+          - generic [ref=e488]: "6"
+        - button "Future Trends & Challenges 1 Explainable AI (XAI) for transparency. 2 Federated learning for data privacy. 3 Addressing algorithmic bias & fairness. 4 Regulatory frameworks and ethical guidelines. 7" [ref=e489] [cursor=pointer]:
+          - generic [ref=e491]:
+            - generic:
+              - img
+            - heading "Future Trends & Challenges" [level=2] [ref=e493]
+            - generic [ref=e494]:
+              - generic:
+                - generic [ref=e495]:
+                  - generic [ref=e496]: "1"
+                  - generic [ref=e497]: Explainable AI (XAI) for transparency.
+                - generic [ref=e498]:
+                  - generic [ref=e499]: "2"
+                  - generic [ref=e500]: Federated learning for data privacy.
+                - generic [ref=e501]:
+                  - generic [ref=e502]: "3"
+                  - generic [ref=e503]: Addressing algorithmic bias & fairness.
+                - generic [ref=e504]:
+                  - generic [ref=e505]: "4"
+                  - generic [ref=e506]: Regulatory frameworks and ethical guidelines.
+          - generic [ref=e508]: "7"
+        - 'button "Conclusion: The Path Forward 1 AI promises transformative healthcare improvements. 2 Ethical considerations are paramount for responsible use. 3 Collaboration is key to realizing AI''s full potential. 4 Continuous learning and adaptation are essential. 8" [ref=e509] [cursor=pointer]':
+          - generic [ref=e511]:
+            - generic:
+              - img
+            - 'heading "Conclusion: The Path Forward" [level=2] [ref=e513]'
+            - generic [ref=e514]:
+              - generic:
+                - generic [ref=e515]:
+                  - generic [ref=e516]: "1"
+                  - generic [ref=e517]: AI promises transformative healthcare improvements.
+                - generic [ref=e518]:
+                  - generic [ref=e519]: "2"
+                  - generic [ref=e520]: Ethical considerations are paramount for responsible use.
+                - generic [ref=e521]:
+                  - generic [ref=e522]: "3"
+                  - generic [ref=e523]: Collaboration is key to realizing AI's full potential.
+                - generic [ref=e524]:
+                  - generic [ref=e525]: "4"
+                  - generic [ref=e526]: Continuous learning and adaptation are essential.
+          - generic [ref=e528]: "8"

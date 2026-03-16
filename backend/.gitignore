@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+temp/
+chroma_db/
+.venv/
+venv/
+deps/
+*.egg-info/
+dist/
+logs/
+*.log
+*.err
+*.error
+*.out

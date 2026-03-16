@@ -1,0 +1,46 @@
+The platform is fully built. Here's a summary of everything created:
+
+What's been built
+Frontend (frontend/) — Vite + React 18 + TypeScript ✅
+File	Purpose
+src/App.tsx + App.css	Root layout: header + 3-panel body
+components/TemplateSidebar/	15% sidebar with 5 clickable SVG template cards
+components/ChatPanel/	35% chat panel with streaming bubbles + input
+components/PPTPreview/	50% preview with slide canvas, thumbnail strip, download buttons
+components/SlideRenderer/	5 slide types: Title, Content, Diagram (Mermaid), Table, Timeline
+components/ModelSelector/	Live Ollama model dropdown
+components/LanguageToggle/	EN / TA+EN toggle
+lib/templates/	5 full SVG templates: Corporate Blue, Tech Dark, Creative Gradient, Minimal Mono, Tamil Heritage
+lib/pptxgen.ts	PPTXGenJS wrapper for all slide types (dynamic import)
+hooks/useChat.ts	SSE streaming hook
+hooks/useExport.ts	PPT + PDF download
+store/	Zustand: session, presentation state
+Backend (backend/) — FastAPI + LangGraph ✅
+File	Purpose
+app/main.py	FastAPI app, CORS, /temp static, 24hr cleanup
+app/agents/	LangGraph 4-node graph: content → structure → image → assembly
+app/services/llm_service.py	Graph compiled with MemorySaver (session memory)
+app/services/pollinations.py	Async Pollinations.ai image download → temp/{session_id}/
+app/services/rag_service.py	ChromaDB + nomic-embed-text-v2-moe (with fallback)
+app/services/export_service.py	reportlab PDF from base64 slide images
+app/routers/chat.py	SSE streaming, slide intent detection, Tanglish support
+app/routers/	All 6 API endpoints
+How to run
+1. Add your API keys to backend/.env:
+
+
+OLLAMA_CLOUD_API_KEY=your_key
+POLLINATIONS_API_KEY=your_key
+2. Start backend:
+
+
+cd backend && python run.py
+3. Start frontend:
+
+
+cd frontend && npm run dev
+4. (Optional) Seed RAG:
+
+
+cd backend && python seed_knowledge.py
+Open http://localhost:3000 — select a template, pick a model, type: "prepare me a slide for Machine Learning in Healthcare"

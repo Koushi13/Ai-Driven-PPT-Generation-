@@ -1,0 +1,65 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e6]
+      - generic [ref=e9]: AI PPT Generator
+    - generic [ref=e10]:
+      - combobox "Select AI model" [ref=e11] [cursor=pointer]:
+        - option "gemma3:4b-cloud"
+        - option "ministral-3:3b-cloud"
+        - option "ministral-3:8b-cloud"
+        - option "gemini-3-flash-preview:cloud"
+        - option "gemma3:12b-cloud" [selected]
+        - option "gemma3:27b-cloud"
+        - option "ministral-3:14b-cloud"
+        - option "devstral-small-2:24b-cloud"
+        - option "mistral-large-3:675b-cloud"
+        - option "qwen3.5:397b-cloud"
+        - option "deepseek-v3.1:671b-cloud"
+        - option "kimi-k2:1t-cloud"
+        - option "devstral-2:123b-cloud"
+        - option "glm-5:cloud"
+        - option "cogito-2.1:671b-cloud"
+        - option "gpt-oss:120b-cloud"
+        - option "deepseek-v3.2:cloud"
+      - img
+    - generic [ref=e12]:
+      - button "AI IMG" [ref=e13] [cursor=pointer]
+      - button "SVG" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - button "EN" [ref=e16] [cursor=pointer]
+      - button "TA+EN" [ref=e17] [cursor=pointer]
+    - button "New session" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+  - generic [ref=e20]:
+    - generic [ref=e21]:
+      - paragraph [ref=e22]: Templates
+      - button "Corporate Blue" [ref=e23] [cursor=pointer]:
+        - img [ref=e25]
+        - paragraph [ref=e37]: Corporate Blue
+      - button "Tech Dark" [ref=e38] [cursor=pointer]:
+        - img [ref=e40]
+        - paragraph [ref=e54]: Tech Dark
+      - button "Creative Gradient" [ref=e55] [cursor=pointer]:
+        - img [ref=e57]
+        - paragraph [ref=e70]: Creative Gradient
+      - button "Minimal Mono" [ref=e71] [cursor=pointer]:
+        - img [ref=e73]
+        - paragraph [ref=e86]: Minimal Mono
+      - button "Tamil Heritage" [ref=e87] [cursor=pointer]:
+        - img [ref=e89]
+        - paragraph [ref=e106]: Tamil Heritage
+    - generic [ref=e107]:
+      - generic [ref=e109]:
+        - img [ref=e110]
+        - paragraph [ref=e113]: Select a template, then describe your presentation
+        - paragraph [ref=e114]:
+          - text: "Try:"
+          - emphasis [ref=e115]: "\"Prepare me a slide for Machine Learning in Healthcare\""
+      - generic [ref=e116]:
+        - textbox "Prepare me a slide for... (or ask anything)" [ref=e117]
+        - button "Send (Enter)" [ref=e118] [cursor=pointer]:
+          - img [ref=e119]
+    - generic [ref=e124]:
+      - img [ref=e125]
+      - paragraph [ref=e128]: Your slides will appear here

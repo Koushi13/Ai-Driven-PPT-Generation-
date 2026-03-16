@@ -1,0 +1,176 @@
+[  550238ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  550783ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  551163ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  551316ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  551679ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  551846ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  552336ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  552498ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  553062ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  553250ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  553896ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  554083ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  554875ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  555059ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717
+[  555947ms] [ERROR] Error inlining remote css file SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:678:23
+    at Array.forEach (<anonymous>)
+    at getCSSRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:675:15)
+    at parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:26)
+    at getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:23)
+    at embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:106)
+    at toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:9)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:705
+[  556094ms] [ERROR] Error while reading CSS rules from https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif:wght@400;700&display=swap SecurityError: Failed to read the 'cssRules' property from 'CSSStyleSheet': Cannot access rules
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:714:25
+    at Array.forEach (<anonymous>)
+    at http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:711:17
+    at async parseWebFontRules (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:733:20)
+    at async getWebFontCSS (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:756:17)
+    at async embedWebFonts (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:765:100)
+    at async toSvg (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:782:3)
+    at async toCanvas (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:790:15)
+    at async toPng (http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:818:18)
+    at async http://localhost:3000/src/hooks/useExport.ts:31:23 @ http://localhost:3000/node_modules/.vite/deps/html-to-image.js?v=3875e64c:717

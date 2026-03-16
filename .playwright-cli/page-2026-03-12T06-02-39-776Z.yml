@@ -1,0 +1,225 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e6]
+        - generic [ref=e9]: AI PPT Generator
+      - generic [ref=e10]:
+        - combobox "Select AI model" [ref=e11] [cursor=pointer]:
+          - option "nomic-embed-text-v2-moe:latest"
+          - option "qwen3-vl:4b"
+          - option "mistral-large-3:675b-cloud"
+          - option "gemma3:27b-cloud"
+          - option "gemma3:12b-cloud" [selected]
+          - option "gemma3:4b-cloud"
+          - option "gemini-3-flash-preview:cloud"
+          - option "ministral-3:14b-cloud"
+          - option "ministral-3:8b-cloud"
+          - option "ministral-3:3b-cloud"
+          - option "rnj-1:8b-cloud"
+          - option "nemotron-3-nano:30b-cloud"
+          - option "devstral-2:123b-cloud"
+          - option "devstral-small-2:24b-cloud"
+          - option "gpt-oss:120b-cloud"
+          - option "gpt-oss:20b-cloud"
+          - option "cogito-2.1:671b-cloud"
+          - option "deepseek-v3.1:671b-cloud"
+          - option "deepseek-v3.2:cloud"
+          - option "kimi-k2:1t-cloud"
+          - option "kimi-k2-thinking:cloud"
+          - option "kimi-k2.5:cloud"
+          - option "minimax-m2.1:cloud"
+          - option "minimax-m2:cloud"
+          - option "minimax-m2.5:cloud"
+          - option "glm-4.6:cloud"
+          - option "glm-4.7:cloud"
+          - option "glm-5:cloud"
+          - option "qwen3-vl:235b-instruct-cloud"
+          - option "qwen3-vl:235b-cloud"
+          - option "qwen3-next:80b-cloud"
+          - option "qwen3-coder:480b-cloud"
+          - option "qwen3-coder-next:cloud"
+          - option "qwen3.5:397b-cloud"
+          - option "qwen3.5:cloud"
+        - img
+      - generic [ref=e12]:
+        - button "AI IMG" [ref=e13] [cursor=pointer]
+        - button "SVG" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - button "EN" [ref=e16] [cursor=pointer]
+        - button "TA+EN" [ref=e17] [cursor=pointer]
+      - button "New session" [ref=e18] [cursor=pointer]:
+        - img [ref=e19]
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: Templates
+        - button "Corporate Blue" [ref=e23] [cursor=pointer]:
+          - img [ref=e198]
+          - paragraph [ref=e37]: Corporate Blue
+        - button "Tech Dark" [ref=e38] [cursor=pointer]:
+          - img [ref=e210]
+          - paragraph [ref=e54]: Tech Dark
+        - button "Creative Gradient" [ref=e55] [cursor=pointer]:
+          - img [ref=e224]
+          - paragraph [ref=e70]: Creative Gradient
+        - button "Minimal Mono" [ref=e71] [cursor=pointer]:
+          - img [ref=e237]
+          - paragraph [ref=e86]: Minimal Mono
+        - button "Tamil Heritage" [ref=e87] [cursor=pointer]:
+          - img [ref=e250]
+          - paragraph [ref=e106]: Tamil Heritage
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e267]:
+            - img [ref=e269]
+            - paragraph [ref=e288]: Create 5 slide healthcare AI deck with timeline
+          - generic [ref=e274]:
+            - img [ref=e276]
+            - generic [ref=e279]:
+              - paragraph [ref=e289]:
+                - text: Generating your presentation on
+                - strong [ref=e290]: Create 5 slide healthcare AI deck with timeline
+                - text: ...
+              - paragraph [ref=e291]: ✓ Created 7 slides. Preview updated on the right!
+        - generic [ref=e116]:
+          - textbox "Prepare me a slide for... (or ask anything)" [ref=e117]
+          - button "Send (Enter)" [active] [ref=e292] [cursor=pointer]:
+            - img [ref=e293]
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - paragraph [ref=e296]: The Evolution and Future of AI in Healthcare
+          - generic [ref=e299]:
+            - generic:
+              - img
+            - generic [ref=e301]:
+              - 'heading "AI in Healthcare: A Transformative Journey" [level=1] [ref=e302]'
+              - paragraph [ref=e303]: From Promise to Practice and Beyond
+          - generic [ref=e304]:
+            - button [disabled] [ref=e305]:
+              - img [ref=e306]
+            - generic [ref=e308]: 1 / 7
+            - button [ref=e309] [cursor=pointer]:
+              - img [ref=e310]
+          - generic [ref=e312]:
+            - button "PPT" [ref=e313] [cursor=pointer]:
+              - img [ref=e314]
+              - img [ref=e317]
+              - text: PPT
+            - button "PDF" [ref=e320] [cursor=pointer]:
+              - img [ref=e321]
+              - img [ref=e324]
+              - text: PDF
+        - generic [ref=e327]:
+          - 'button "AI in Healthcare: A Transformative Journey From Promise to Practice and Beyond 1" [ref=e328] [cursor=pointer]':
+            - generic [ref=e330]:
+              - generic:
+                - img
+              - generic [ref=e332]:
+                - 'heading "AI in Healthcare: A Transformative Journey" [level=1] [ref=e333]'
+                - paragraph [ref=e334]: From Promise to Practice and Beyond
+            - generic [ref=e335]: "1"
+          - 'button "A Historical Timeline: Key Milestones 2" [ref=e336] [cursor=pointer]':
+            - generic [ref=e338]:
+              - generic:
+                - img
+              - 'heading "A Historical Timeline: Key Milestones" [level=2] [ref=e340]'
+            - generic [ref=e343]: "2"
+          - 'button "Current Applications: Patient Care 1 Personalized medicine through data analysis. 2 AI-powered virtual assistants for patient support. 3 Drug discovery and development acceleration. 4 Improved diagnostics and early disease detection. 3" [ref=e344] [cursor=pointer]':
+            - generic [ref=e346]:
+              - generic:
+                - img
+              - 'heading "Current Applications: Patient Care" [level=2] [ref=e348]'
+              - generic [ref=e349]:
+                - generic:
+                  - generic [ref=e350]:
+                    - generic [ref=e351]: "1"
+                    - generic [ref=e352]: Personalized medicine through data analysis.
+                  - generic [ref=e353]:
+                    - generic [ref=e354]: "2"
+                    - generic [ref=e355]: AI-powered virtual assistants for patient support.
+                  - generic [ref=e356]:
+                    - generic [ref=e357]: "3"
+                    - generic [ref=e358]: Drug discovery and development acceleration.
+                  - generic [ref=e359]:
+                    - generic [ref=e360]: "4"
+                    - generic [ref=e361]: Improved diagnostics and early disease detection.
+            - generic [ref=e363]: "3"
+          - 'button "Current Applications: Operational Efficiency 1 Automated administrative tasks and workflows. 2 Predictive analytics for resource optimization. 3 Reduced operational costs and improved efficiency. 4 Enhanced supply chain management and logistics. 4" [ref=e364] [cursor=pointer]':
+            - generic [ref=e366]:
+              - generic:
+                - img
+              - 'heading "Current Applications: Operational Efficiency" [level=2] [ref=e368]'
+              - generic [ref=e369]:
+                - generic:
+                  - generic [ref=e370]:
+                    - generic [ref=e371]: "1"
+                    - generic [ref=e372]: Automated administrative tasks and workflows.
+                  - generic [ref=e373]:
+                    - generic [ref=e374]: "2"
+                    - generic [ref=e375]: Predictive analytics for resource optimization.
+                  - generic [ref=e376]:
+                    - generic [ref=e377]: "3"
+                    - generic [ref=e378]: Reduced operational costs and improved efficiency.
+                  - generic [ref=e379]:
+                    - generic [ref=e380]: "4"
+                    - generic [ref=e381]: Enhanced supply chain management and logistics.
+            - generic [ref=e383]: "4"
+          - 'button "AI-Powered Diagnostics: Patient Journey graph TD A[Patient Symptoms] --> B{AI Analysis (Imaging, Data)}; B -- Positive --> C[Diagnosis & Treatment Plan]; B -- Negative --> D[Further Investigation]; D --> B; C --> E[Patient Monitoring & Follow-up]; E --> F[Improved Outcomes] 5" [ref=e384] [cursor=pointer]':
+            - generic [ref=e386]:
+              - 'heading "AI-Powered Diagnostics: Patient Journey" [level=2] [ref=e388]'
+              - generic [ref=e390]: "graph TD A[Patient Symptoms] --> B{AI Analysis (Imaging, Data)}; B -- Positive --> C[Diagnosis & Treatment Plan]; B -- Negative --> D[Further Investigation]; D --> B; C --> E[Patient Monitoring & Follow-up]; E --> F[Improved Outcomes]"
+            - generic [ref=e392]: "5"
+          - button "Future Trends & Challenges Trend Challenge Mitigation Strategy Explainable AI (XAI) Lack of Transparency Develop interpretable models Federated Learning Data Privacy Concerns Implement secure data sharing protocols AI-Driven Robotics Job Displacement Retraining and upskilling programs Generative AI in Drug Discovery Validation and Safety Rigorous clinical trials and testing 6" [ref=e393] [cursor=pointer]:
+            - generic [ref=e395]:
+              - heading "Future Trends & Challenges" [level=2] [ref=e397]
+              - table [ref=e399]:
+                - rowgroup [ref=e400]:
+                  - row "Trend Challenge Mitigation Strategy" [ref=e401]:
+                    - columnheader "Trend" [ref=e402]
+                    - columnheader "Challenge" [ref=e403]
+                    - columnheader "Mitigation Strategy" [ref=e404]
+                - rowgroup [ref=e405]:
+                  - row "Explainable AI (XAI) Lack of Transparency Develop interpretable models" [ref=e406]:
+                    - cell "Explainable AI (XAI)" [ref=e407]
+                    - cell "Lack of Transparency" [ref=e408]
+                    - cell "Develop interpretable models" [ref=e409]
+                  - row "Federated Learning Data Privacy Concerns Implement secure data sharing protocols" [ref=e410]:
+                    - cell "Federated Learning" [ref=e411]
+                    - cell "Data Privacy Concerns" [ref=e412]
+                    - cell "Implement secure data sharing protocols" [ref=e413]
+                  - row "AI-Driven Robotics Job Displacement Retraining and upskilling programs" [ref=e414]:
+                    - cell "AI-Driven Robotics" [ref=e415]
+                    - cell "Job Displacement" [ref=e416]
+                    - cell "Retraining and upskilling programs" [ref=e417]
+                  - row "Generative AI in Drug Discovery Validation and Safety Rigorous clinical trials and testing" [ref=e418]:
+                    - cell "Generative AI in Drug Discovery" [ref=e419]
+                    - cell "Validation and Safety" [ref=e420]
+                    - cell "Rigorous clinical trials and testing" [ref=e421]
+            - generic [ref=e423]: "6"
+          - button "Conclusion 1 AI is revolutionizing healthcare delivery. 2 Ethical considerations are paramount for responsible AI. 3 Collaboration is key to unlocking AI's full potential. 4 The future of healthcare is intelligent and patient-centric. 7" [ref=e424] [cursor=pointer]:
+            - generic [ref=e426]:
+              - generic:
+                - img
+              - heading "Conclusion" [level=2] [ref=e428]
+              - generic [ref=e430]:
+                - generic [ref=e431]:
+                  - generic [ref=e432]: "1"
+                  - generic [ref=e433]: AI is revolutionizing healthcare delivery.
+                - generic [ref=e434]:
+                  - generic [ref=e435]: "2"
+                  - generic [ref=e436]: Ethical considerations are paramount for responsible AI.
+                - generic [ref=e437]:
+                  - generic [ref=e438]: "3"
+                  - generic [ref=e439]: Collaboration is key to unlocking AI's full potential.
+                - generic [ref=e440]:
+                  - generic [ref=e441]: "4"
+                  - generic [ref=e442]: The future of healthcare is intelligent and patient-centric.
+            - generic [ref=e444]: "7"
+  - document [ref=e446]:
+    - generic [ref=e447]:
+      - generic [ref=e454]: Syntax error in text
+      - generic [ref=e455]: mermaid version 11.13.0
+  - document [ref=e457]:
+    - generic [ref=e458]:
+      - generic [ref=e465]: Syntax error in text
+      - generic [ref=e466]: mermaid version 11.13.0
